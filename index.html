@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gyantara Academy - Premier School Education</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <h1>🎓 Gyantara Academy</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#programs">Programs</a></li>
+                <li><a href="#faculty">Faculty</a></li>
+                <li><a href="#admissions">Admissions</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h2>Welcome to Gyantara Academy</h2>
+            <p>Empowering minds, shaping futures</p>
+            <button class="cta-btn" onclick="scrollToSection('admissions')">Apply Now</button>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2>About Us</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        Gyantara Academy is a premier educational institution dedicated to providing 
+                        world-class education and fostering holistic development of students. With a 
+                        commitment to excellence, we blend traditional values with modern pedagogical approaches.
+                    </p>
+                    <ul>
+                        <li>✓ Experienced and dedicated faculty</li>
+                        <li>✓ State-of-the-art infrastructure</li>
+                        <li>✓ Comprehensive curriculum</li>
+                        <li>✓ Extracurricular activities</li>
+                        <li>✓ Focus on character development</li>
+                    </ul>
+                </div>
+                <div class="about-image">
+                    <div class="placeholder-image">📚 School Building</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Programs Section -->
+    <section id="programs" class="programs">
+        <div class="container">
+            <h2>Our Programs</h2>
+            <div class="program-grid">
+                <div class="program-card">
+                    <h3>Primary Section</h3>
+                    <p>Classes I-V</p>
+                    <p class="description">Foundation building with focus on basic concepts and creative thinking</p>
+                </div>
+                <div class="program-card">
+                    <h3>Middle School</h3>
+                    <p>Classes VI-VIII</p>
+                    <p class="description">Conceptual understanding and skill development</p>
+                </div>
+                <div class="program-card">
+                    <h3>Secondary School</h3>
+                    <p>Classes IX-X</p>
+                    <p class="description">Advanced learning with board exam preparation</p>
+                </div>
+                <div class="program-card">
+                    <h3>Senior Secondary</h3>
+                    <p>Classes XI-XII</p>
+                    <p class="description">Specialized streams: Science, Commerce, Humanities</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Faculty Section -->
+    <section id="faculty" class="faculty">
+        <div class="container">
+            <h2>Our Faculty</h2>
+            <div class="faculty-grid">
+                <div class="faculty-card">
+                    <div class="faculty-avatar">👨‍🏫</div>
+                    <h3>Dr. Rajesh Kumar</h3>
+                    <p>Principal</p>
+                    <p class="qualification">M.A., B.Ed, Ph.D.</p>
+                </div>
+                <div class="faculty-card">
+                    <div class="faculty-avatar">👩‍🏫</div>
+                    <h3>Mrs. Priya Singh</h3>
+                    <p>Vice Principal</p>
+                    <p class="qualification">M.Sc., B.Ed</p>
+                </div>
+                <div class="faculty-card">
+                    <div class="faculty-avatar">👨‍🏫</div>
+                    <h3>Mr. Amit Patel</h3>
+                    <p>Science Department Head</p>
+                    <p class="qualification">M.Sc., B.Ed</p>
+                </div>
+                <div class="faculty-card">
+                    <div class="faculty-avatar">👩‍🏫</div>
+                    <h3>Ms. Neha Sharma</h3>
+                    <p>English Department Head</p>
+                    <p class="qualification">M.A., B.Ed</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Admissions Section -->
+    <section id="admissions" class="admissions">
+        <div class="container">
+            <h2>Admissions</h2>
+            <div class="admission-content">
+                <div class="admission-info">
+                    <h3>Admission Process</h3>
+                    <ol>
+                        <li>Fill the application form</li>
+                        <li>Submit required documents</li>
+                        <li>Appear for entrance test</li>
+                        <li>Personal interview</li>
+                        <li>Final selection and enrollment</li>
+                    </ol>
+                </div>
+                <div class="admission-form">
+                    <h3>Quick Inquiry</h3>
+                    <form id="admissionForm">
+                        <input type="text" placeholder="Full Name" required>
+                        <input type="email" placeholder="Email" required>
+                        <input type="tel" placeholder="Phone" required>
+                        <select required>
+                            <option>Select Class</option>
+                            <option>Class I-V</option>
+                            <option>Class VI-VIII</option>
+                            <option>Class IX-X</option>
+                            <option>Class XI-XII</option>
+                        </select>
+                        <button type="submit" class="submit-btn">Submit</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <h3>📍 Address</h3>
+                        <p>Gyantara Academy<br>School Road, Education District<br>City, State 123456</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>📞 Phone</h3>
+                        <p>+91-XXXX-XXXXXX<br>+91-XXXX-XXXXXX</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>✉️ Email</h3>
+                        <p>info@gyantaraacademy.edu<br>admissions@gyantaraacademy.edu</p>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <input type="text" placeholder="Name" required>
+                        <input type="email" placeholder="Email" required>
+                        <textarea placeholder="Message" rows="5" required></textarea>
+                        <button type="submit" class="submit-btn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Gyantara Academy. All rights reserved.</p>
+            <p>Empowering minds, shaping futures</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
